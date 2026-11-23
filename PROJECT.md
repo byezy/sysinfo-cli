@@ -6,7 +6,7 @@ Project record for this tree, reviewed 19 November 2026. Git facts are from this
 
 | | |
 |---|---|
-| Path | `~/development/tools/sysinfo-cli` |
+| Path | `~/dev/tools/sysinfo-cli` |
 | Kind | Tool or library |
 | Stack | Rust |
 | Repo | byezy/sysinfo-cli |
