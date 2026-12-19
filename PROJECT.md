@@ -2,7 +2,7 @@
 
 [All projects](../../WORKSPACE.md)
 
-Project record for this tree, reviewed 19 November 2026. Git facts are from this machine at review time, taken before this file was added.
+Project record for this tree, reviewed 20 December 2026. Git facts are from this machine at review time, taken before this file was added.
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@ Project record for this tree, reviewed 19 November 2026. Git facts are from this
 | Kind | Tool or library |
 | Stack | Rust |
 | Repo | byezy/sysinfo-cli |
-| State | clean, in sync, 2026-04-06 |
+| State | clean, in sync, 2026-11-23 |
 
 ## What it is
 
@@ -28,13 +28,13 @@ This folder is its own git repository.
 - Upstream: `origin/main`
 - Remote: https://github.com/byezy/sysinfo-cli.git
 - Ahead / behind: 0 ahead, 0 behind
-- Commits: 6
-- Latest commit: 2026-04-06 `477be1b` chore: ignore .idea
+- Commits: 8
+- Latest commit: 2026-11-23 `a5f8930` Point workspace paths at ~/dev.
 - Working tree: clean
 
 ## Review
 
-Second pass on 16 November 2026. How this was judged, and how to refresh it, is in [_workspace/review/README.md](../../_workspace/review/README.md).
+Second pass on 20 December 2026. How this was judged, and how to refresh it, is in [_workspace/review/README.md](../../_workspace/review/README.md).
 
 Depth for this pass: a file census, the test filenames, the README, and the git snapshot. Tests were not executed. There is no coverage percentage.
 
